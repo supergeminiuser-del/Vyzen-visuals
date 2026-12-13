@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Frequently asked questions about Vyzen, the free visual enhancement mod for Minecraft.">
+<meta name="theme-color" content="#0a0e0c">
+<title>Vyzen FAQ — free visual mod for Minecraft</title>
+<link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/">
+      <img src="icons/logo.svg" alt="">
+      Vyzen
+    </a>
+    <nav class="nav-links" id="primary-nav" aria-label="Main">
+      <a href="/">Overview</a>
+      <a href="install.html">Install</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="faq.html" aria-current="page">FAQ</a>
+          <a class="nav-download" href="/download"><img src="icons/download.svg" alt=""> Download Vyzen</a>
+    </nav>
+    <a class="btn btn-primary btn-small" href="/download">
+      <img src="icons/download.svg" alt=""> Download Vyzen
+    </a>
+    <button class="nav-burger" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <p class="mono-label">FAQ</p>
+      <h1 class="page-title">Straight <span class="accent">answers</span></h1>
+      <p class="lede">The short version: Vyzen is free, visual-only, and installs as one jar file. The longer version is below.</p>
+    </div>
+  </section>
+
+  <section class="section-pad">
+    <div class="wrap">
+      <div class="accordion narrow">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">Is Vyzen really free?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">Yes. There's no paid version, no key to redeem, and no account to make. The download on this site is the whole product. If a site tries to charge you for it, that's not us.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">What exactly does it change?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">Four visual things: custom particles, sky and lighting polish, a cleaner HUD, and smoother animations for menus and camera movement. Each one is a separate toggle in the in-game ClickGUI, so you can run any mix of them — or none.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">Does it affect gameplay at all?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">No. Vyzen changes how things are drawn on your screen; it doesn't change damage, movement, blocks, items, or anything sent to or from the server. That said, mod rules vary by server — give the rules of wherever you play a quick read if you're unsure.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">What do I need to run it?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">Minecraft Java Edition 1.21.x with Fabric Loader installed. Vyzen itself is a single .jar you drop into your mods folder. The <a href="install.html">install guide</a> walks through finding that folder for the default launcher and for Modrinth, Prism, and Feather.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">How do I open the settings menu?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">Press <kbd class="keycap">Right Shift</kbd> while in game. The ClickGUI lists each effect with its own toggle, and changes apply straight away. The key can be rebound in Minecraft's controls screen, and your choices are remembered between sessions.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">Will it slow my game down?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">It shouldn't, noticeably. The effects are light render-time changes, and anything you don't like can be toggled off without restarting. If you're on a very weak machine, try turning particles off first — that's the most visible of the four.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">Can other players see my effects?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">No — what you see is local to your client. Other players see plain, unmodded Minecraft, which also means your screenshots and recordings are the only place the polish shows up. (That's rather the point.)</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">How do I remove it?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">Delete <code>vyzen.jar</code> from your mods folder and restart the game. There's no installer and nothing running in the background, so that's the complete uninstall.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/"><img src="icons/logo.svg" alt=""> Vyzen</a>
+        <p>A free visual enhancement mod for Minecraft. Particles, sky and lighting, HUD, and smooth animations — visual polish only.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <p class="footer-col-title">Vyzen</p>
+          <a href="/">Overview</a>
+          <a href="/download">Download Vyzen</a>
+          <a href="changelog.html">Changelog</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">Support</p>
+          <a href="install.html">Install guide</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Vyzen. Free to download and use.</span>
+      <span>Not affiliated with Mojang, Microsoft, or DonutSMP.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

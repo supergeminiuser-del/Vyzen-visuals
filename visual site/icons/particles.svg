@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <style>
+    .f { animation: float 3.2s ease-in-out infinite alternate; }
+    @keyframes float { from { transform: translateY(1.8px); } to { transform: translateY(-1.8px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g class="f">
+    <path d="M24 7L28 20L41 24L28 28L24 41L20 28L7 24L20 20Z" fill="#e7ece5"/>
+    <circle cx="39" cy="9" r="3" fill="#84b295"/>
+    <circle cx="9" cy="39" r="2.6" fill="#84b295"/>
+    <circle cx="40" cy="38" r="2.2" fill="#a9c4b2"/>
+    <circle cx="9" cy="10" r="2.2" fill="#a9c4b2"/>
+  </g>
+</svg>

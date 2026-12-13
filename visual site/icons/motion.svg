@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <style>
+    .f { animation: float 3.2s ease-in-out infinite alternate; animation-delay: -.5s; }
+    @keyframes float { from { transform: translateY(1.8px); } to { transform: translateY(-1.8px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g class="f">
+    <path d="M7 16C14 6 20 6 26 16S38 26 41 16" stroke="#84b295" stroke-width="3.5" stroke-linecap="round" opacity=".65"/>
+    <path d="M7 26C14 16 20 16 26 26S38 36 41 26" stroke="#e7ece5" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="41" cy="26" r="3" fill="#84b295"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+# Render Blueprint — free web service.
+# Docs: https://render.com/docs/blueprint-spec
+# NOTE (free tier): instance spins down after idle time and the filesystem is
+# ephemeral — the SQLite DB in data/ and any file not committed to the repo
+# can reset on redeploy. Commit files/vyzen.jar to the repo, or upgrade to a
+# paid instance with a persistent disk for durable stats. See README.md.
+services:
+  - type: web
+    name: vyzen
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: HOST
+        value: "0.0.0.0"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: IP_HASH_SALT
+        sync: false

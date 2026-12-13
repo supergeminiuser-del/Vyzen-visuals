@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vyzen is a free visual enhancement mod for Minecraft (DonutSMP). Custom particles, sky and lighting polish, a clean HUD, and smooth animations — with a simple Right Shift menu to toggle each effect.">
+<meta name="theme-color" content="#0a0e0c">
+<title>Vyzen — free visual mod for Minecraft</title>
+<link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/">
+      <img src="icons/logo.svg" alt="">
+      Vyzen
+    </a>
+    <nav class="nav-links" id="primary-nav" aria-label="Main">
+      <a href="/" aria-current="page">Overview</a>
+      <a href="install.html">Install</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="faq.html">FAQ</a>
+          <a class="nav-download" href="/download"><img src="icons/download.svg" alt=""> Download Vyzen</a>
+    </nav>
+    <a class="btn btn-primary btn-small" href="/download">
+      <img src="icons/download.svg" alt=""> Download Vyzen
+    </a>
+    <button class="nav-burger" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="mono-label">Visual enhancement mod &middot; DonutSMP</p>
+      <h1>Minecraft,<span class="line2 accent">polished.</span></h1>
+      <p class="hero-sub">
+        Vyzen is a free mod that makes the game look better: drifting particles,
+        softer sky and lighting, a tidy HUD, and animations that don't judder.
+        It changes how things look on your screen — nothing about how the game plays.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/download">
+          <img src="icons/download.svg" alt=""> Download Vyzen
+        </a>
+        <a class="btn btn-ghost" href="install.html">See how to install</a>
+      </div>
+      <p class="hero-note">Free forever &middot; Fabric &middot; Java 1.21.x &middot; No account, no key, no launcher to install</p>
+
+      <div class="stats-strip" role="group" aria-label="Download statistics">
+        <div class="stat-chip">
+          <div class="num" data-stat="total">—</div>
+          <div class="lbl">Total downloads</div>
+        </div>
+        <div class="stat-chip">
+          <div class="num" data-stat="today">—</div>
+          <div class="lbl">Downloads today</div>
+        </div>
+        <div class="stat-chip">
+          <div class="num" data-stat="version">—</div>
+          <div class="lbl">Latest version</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="mono-label">What it changes</p>
+        <h2>Four effects. <span class="accent">Toggle each one.</span></h2>
+        <p>Every part of Vyzen can be switched on or off separately, so you can keep the look you like and drop the rest.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon-box"><img src="icons/particles.svg" alt=""></div>
+          <h3><span class="idx">/ 01</span>Particles</h3>
+          <p>Soft trails behind movement, gentle ambient sparkles near blocks, and small bursts when things break or land. Pretty without getting in the way.</p>
+        </article>
+        <article class="card">
+          <div class="icon-box"><img src="icons/sky.svg" alt=""></div>
+          <h3><span class="idx">/ 02</span>Sky &amp; lighting</h3>
+          <p>Warmer sunsets, smoother fog where distant blocks meet the horizon, and lighting that blends instead of snapping between shades.</p>
+        </article>
+        <article class="card">
+          <div class="icon-box"><img src="icons/hud.svg" alt=""></div>
+          <h3><span class="idx">/ 03</span>HUD</h3>
+          <p>A cleaner heads-up display: compact status readouts with consistent spacing and type, so the important numbers are easy to read at a glance.</p>
+        </article>
+        <article class="card">
+          <div class="icon-box"><img src="icons/motion.svg" alt=""></div>
+          <h3><span class="idx">/ 04</span>Smooth animations</h3>
+          <p>Menus, camera movement, and in-game transitions ease in and out instead of jumping. Small thing, but you feel it everywhere.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="mono-label">The menu</p>
+        <h2>One key. <span class="accent">A small menu.</span></h2>
+        <p>
+          Press <kbd class="keycap">Right Shift</kbd> at any time to open Vyzen's ClickGUI.
+          It's a short list, not a maze — each effect gets one toggle, and changes apply immediately.
+        </p>
+      </div>
+      <div class="gui-layout">
+        <div class="gui-panel">
+          <h3>Inside the ClickGUI</h3>
+          <ul class="gui-list">
+            <li><span class="what">Particles</span><span class="effect">Trails, ambient effects, and impact bursts</span></li>
+            <li><span class="what">Sky &amp; lighting</span><span class="effect">Fog blending, sunset tones, light smoothing</span></li>
+            <li><span class="what">HUD</span><span class="effect">Clean status readouts and layout</span></li>
+            <li><span class="what">Smooth animations</span><span class="effect">Eased menus, camera, and transitions</span></li>
+          </ul>
+        </div>
+        <div class="note-box">
+          <p>The key is rebindable in Minecraft's normal controls screen, and Vyzen remembers your choices between sessions. If you change your mind about an effect, flip it off — it goes away instantly.</p>
+          <p>Everything here is visual. Vyzen doesn't change damage, movement, blocks, or what the server sends you, and it works the same way for everyone looking at your screen share or recording.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="mono-label">Install</p>
+        <h2>Three steps, <span class="accent">about a minute.</span></h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="n">01</span>
+          <h3>Download the jar</h3>
+          <p>Grab the free <code>vyzen.jar</code> using the download button on this page. There's no installer and nothing else to download from us.</p>
+        </div>
+        <div class="step">
+          <span class="n">02</span>
+          <h3>Drop it in your mods folder</h3>
+          <p>On Windows, press <kbd class="keycap">Win + R</kbd> and go to:</p>
+          <div class="path-row"><code class="path-line">%appdata%\.minecraft\mods</code><button type="button" class="copy-btn">Copy</button></div>
+          <p>If you use Modrinth, Prism, or Feather, use that launcher's own mods folder for the profile you play on.</p>
+        </div>
+        <div class="step">
+          <span class="n">03</span>
+          <h3>Launch and press Right Shift</h3>
+          <p>Start Minecraft with Fabric for 1.21.x. Vyzen loads with the game — press <kbd class="keycap">Right Shift</kbd> whenever you want to change an effect.</p>
+        </div>
+      </div>
+      <p class="mt-link"><a href="install.html">Read the full install guide &rarr;</a></p>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="mono-label">Changelog</p>
+        <h2>What's <span class="accent">new</span></h2>
+      </div>
+      <div class="timeline" id="changelog-preview">
+        <p class="empty-note">Loading the latest changes…</p>
+      </div>
+      <p class="mt-link"><a href="changelog.html">See the full changelog &rarr;</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="mono-label">FAQ</p>
+        <h2>Fair <span class="accent">questions</span></h2>
+      </div>
+      <div class="accordion">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">Is Vyzen free?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">Yes — completely. There's no paid tier, no key, and no account. Download the jar, put it in your mods folder, done.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">Does it give advantages?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">No. Vyzen only changes how the game looks on your screen — particles, sky, HUD layout, and animation smoothing. It doesn't touch gameplay, reach, movement, or anything the server checks. As with any mod, it's still worth a quick check of a server's own rules before using it there.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">What do I need to run it?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">Minecraft Java 1.21.x with Fabric Loader installed. Vyzen is a single .jar file that goes in your mods folder — there's no separate installer.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">How do I open the settings?<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">Press Right Shift in game. That opens the ClickGUI with one toggle per effect. You can rebind the key in Minecraft's controls screen, and your choices are saved automatically.</div>
+        </div>
+      </div>
+      <p class="mt-link"><a href="faq.html">More answers &rarr;</a></p>
+    </div>
+  </section>
+
+  <section class="section cta-pad-top">
+    <div class="wrap">
+      <div class="cta-band">
+        <p class="mono-label">Free download</p>
+        <h2>Get <span class="accent">Vyzen</span></h2>
+        <p>One small jar. Four visual effects. Toggle whatever you like with Right Shift, and turn anything off the moment you don't.</p>
+        <a class="btn btn-primary" href="/download">
+          <img src="icons/download.svg" alt=""> Download Vyzen
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/">
+          <img src="icons/logo.svg" alt=""> Vyzen
+        </a>
+        <p>A free visual enhancement mod for Minecraft. Particles, sky and lighting, HUD, and smooth animations — visual polish only.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <p class="footer-col-title">Vyzen</p>
+          <a href="/">Overview</a>
+          <a href="/download">Download Vyzen</a>
+          <a href="changelog.html">Changelog</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">Support</p>
+          <a href="install.html">Install guide</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Vyzen. Free to download and use.</span>
+      <span>Not affiliated with Mojang, Microsoft, or DonutSMP.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
