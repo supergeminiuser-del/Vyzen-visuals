@@ -74,6 +74,25 @@ Prefer a different host? The included `Dockerfile` runs the same app on any
 container host (Northflak, Fly.io, a VPS, …) with `docker build -t vyzen .`
 then `docker run -p 3000:3000 vyzen`. Set the same env vars either way.
 
+### Deploy on Vercel (project: vyzen-visual)
+
+The repo ships `vercel.json` + `api/index.js`: every path rewrites to the same
+Express app running as a serverless function, with `files/`, `visual site/`
+and `server/` bundled via `includeFiles`.
+
+```powershell
+npm i -g vercel
+vercel login                      # approve in the browser
+vercel link --project vyzen-visual --yes
+vercel env add IP_HASH_SALT production   # paste a long random value when prompted
+vercel deploy --prod
+```
+
+Caveats on the free tier: the SQLite DB lives in `/tmp` and resets on cold
+starts (download counts restart), and rate limiting is per-instance. The
+site, changelog and `/download` itself work immediately; move stats to a
+persistent store (e.g. Turso/libSQL) later if counts need to stick.
+
 ## Security notes
 
 - Parameterized SQL only (`node:sqlite` prepared statements).

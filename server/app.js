@@ -38,7 +38,8 @@ function resolveModFile({ modFilePath, filesDir }) {
 }
 
 export function createApp(options = {}) {
-  const dbPath = options.dbPath ?? process.env.DATABASE_PATH ?? path.join(ROOT, 'data', 'vyzen.db');
+  const dbPath = options.dbPath ?? process.env.DATABASE_PATH
+    ?? (process.env.VERCEL ? '/tmp/vyzen.db' : path.join(ROOT, 'data', 'vyzen.db'));
   const filesDir = options.filesDir ?? FILES_DIR;
   const frontendDir = options.frontendDir ?? FRONTEND_DIR;
   const ipSalt = options.ipSalt ?? process.env.IP_HASH_SALT ?? randomBytes(16).toString('hex');
